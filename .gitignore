@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+accuracy_curve*.png
+shap_summary_scatter.png
+my_cluster_tree.png
+result_data*.xlsx
+.venv/
+venv/
+.env
